@@ -24,9 +24,9 @@
 
   <g>
             <g class="iso-tower" style="transform-origin:225.0px 182.0px; animation-delay:8.0s">
-              <polygon points="211.2,85.0 225.0,92.0 225.0,182.0 211.2,175.0" fill="#38bdf8" />
-              <polygon points="225.0,92.0 238.8,85.0 238.8,175.0 225.0,182.0" fill="#0ea5e9" />
-              <polygon points="225.0,78.0 238.8,85.0 225.0,92.0 211.2,85.0" fill="#e0f2fe" />
+              <polygon points="211.2,171.0 225.0,178.0 225.0,182.0 211.2,175.0" fill="#0f172a" />
+              <polygon points="225.0,178.0 238.8,171.0 238.8,175.0 225.0,182.0" fill="#172033" />
+              <polygon points="225.0,164.0 238.8,171.0 225.0,178.0 211.2,171.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:211.2px 189.0px; animation-delay:8.04s">
@@ -36,15 +36,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:197.4px 196.0px; animation-delay:8.08s">
-              <polygon points="183.6,167.2 197.4,174.2 197.4,196.0 183.6,189.0" fill="#0284c7" />
-              <polygon points="197.4,174.2 211.2,167.2 211.2,189.0 197.4,196.0" fill="#0369a1" />
-              <polygon points="197.4,160.2 211.2,167.2 197.4,174.2 183.6,167.2" fill="#38bdf8" />
+              <polygon points="183.6,185.0 197.4,192.0 197.4,196.0 183.6,189.0" fill="#0f172a" />
+              <polygon points="197.4,192.0 211.2,185.0 211.2,189.0 197.4,196.0" fill="#172033" />
+              <polygon points="197.4,178.0 211.2,185.0 197.4,192.0 183.6,185.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:183.6px 203.0px; animation-delay:8.12s">
-              <polygon points="169.8,159.6 183.6,166.6 183.6,203.0 169.8,196.0" fill="#0284c7" />
-              <polygon points="183.6,166.6 197.4,159.6 197.4,196.0 183.6,203.0" fill="#0369a1" />
-              <polygon points="183.6,152.6 197.4,159.6 183.6,166.6 169.8,159.6" fill="#38bdf8" />
+              <polygon points="169.8,192.0 183.6,199.0 183.6,203.0 169.8,196.0" fill="#0f172a" />
+              <polygon points="183.6,199.0 197.4,192.0 197.4,196.0 183.6,203.0" fill="#172033" />
+              <polygon points="183.6,185.0 197.4,192.0 183.6,199.0 169.8,192.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:169.8px 210.0px; animation-delay:8.16s">
@@ -54,27 +54,27 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:156.0px 217.0px; animation-delay:8.2s">
-              <polygon points="142.2,193.1 156.0,200.1 156.0,217.0 142.2,210.0" fill="#0284c7" />
-              <polygon points="156.0,200.1 169.8,193.1 169.8,210.0 156.0,217.0" fill="#0369a1" />
-              <polygon points="156.0,186.1 169.8,193.1 156.0,200.1 142.2,193.1" fill="#38bdf8" />
+              <polygon points="142.2,206.0 156.0,213.0 156.0,217.0 142.2,210.0" fill="#0f172a" />
+              <polygon points="156.0,213.0 169.8,206.0 169.8,210.0 156.0,217.0" fill="#172033" />
+              <polygon points="156.0,199.0 169.8,206.0 156.0,213.0 142.2,206.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:142.2px 224.0px; animation-delay:8.24s">
-              <polygon points="128.4,200.1 142.2,207.1 142.2,224.0 128.4,217.0" fill="#0284c7" />
-              <polygon points="142.2,207.1 156.0,200.1 156.0,217.0 142.2,224.0" fill="#0369a1" />
-              <polygon points="142.2,193.1 156.0,200.1 142.2,207.1 128.4,200.1" fill="#38bdf8" />
+              <polygon points="128.4,213.0 142.2,220.0 142.2,224.0 128.4,217.0" fill="#0f172a" />
+              <polygon points="142.2,220.0 156.0,213.0 156.0,217.0 142.2,224.0" fill="#172033" />
+              <polygon points="142.2,206.0 156.0,213.0 142.2,220.0 128.4,213.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:238.8px 189.0px; animation-delay:8.08s">
-              <polygon points="225.0,178.0 238.8,185.0 238.8,189.0 225.0,182.0" fill="#0f172a" />
-              <polygon points="238.8,185.0 252.6,178.0 252.6,182.0 238.8,189.0" fill="#172033" />
-              <polygon points="238.8,171.0 252.6,178.0 238.8,185.0 225.0,178.0" fill="#1e293b" />
+              <polygon points="225.0,131.0 238.8,138.0 238.8,189.0 225.0,182.0" fill="#0ea5e9" />
+              <polygon points="238.8,138.0 252.6,131.0 252.6,182.0 238.8,189.0" fill="#0284c7" />
+              <polygon points="238.8,124.0 252.6,131.0 238.8,138.0 225.0,131.0" fill="#7dd3fc" />
             </g>
             
             <g class="iso-tower" style="transform-origin:225.0px 196.0px; animation-delay:8.12s">
-              <polygon points="211.2,185.0 225.0,192.0 225.0,196.0 211.2,189.0" fill="#0f172a" />
-              <polygon points="225.0,192.0 238.8,185.0 238.8,189.0 225.0,196.0" fill="#172033" />
-              <polygon points="225.0,178.0 238.8,185.0 225.0,192.0 211.2,185.0" fill="#1e293b" />
+              <polygon points="211.2,171.4 225.0,178.4 225.0,196.0 211.2,189.0" fill="#0284c7" />
+              <polygon points="225.0,178.4 238.8,171.4 238.8,189.0 225.0,196.0" fill="#0369a1" />
+              <polygon points="225.0,164.4 238.8,171.4 225.0,178.4 211.2,171.4" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:211.2px 203.0px; animation-delay:8.16s">
@@ -96,9 +96,9 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:169.8px 224.0px; animation-delay:8.28s">
-              <polygon points="156.0,213.0 169.8,220.0 169.8,224.0 156.0,217.0" fill="#0f172a" />
-              <polygon points="169.8,220.0 183.6,213.0 183.6,217.0 169.8,224.0" fill="#172033" />
-              <polygon points="169.8,206.0 183.6,213.0 169.8,220.0 156.0,213.0" fill="#1e293b" />
+              <polygon points="156.0,182.7 169.8,189.7 169.8,224.0 156.0,217.0" fill="#0284c7" />
+              <polygon points="169.8,189.7 183.6,182.7 183.6,217.0 169.8,224.0" fill="#0369a1" />
+              <polygon points="169.8,175.7 183.6,182.7 169.8,189.7 156.0,182.7" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:156.0px 231.0px; animation-delay:8.32s">
@@ -108,39 +108,39 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:252.6px 196.0px; animation-delay:8.16s">
-              <polygon points="238.8,142.9 252.6,149.9 252.6,196.0 238.8,189.0" fill="#0ea5e9" />
-              <polygon points="252.6,149.9 266.4,142.9 266.4,189.0 252.6,196.0" fill="#0284c7" />
-              <polygon points="252.6,135.9 266.4,142.9 252.6,149.9 238.8,142.9" fill="#7dd3fc" />
+              <polygon points="238.8,185.0 252.6,192.0 252.6,196.0 238.8,189.0" fill="#0f172a" />
+              <polygon points="252.6,192.0 266.4,185.0 266.4,189.0 252.6,196.0" fill="#172033" />
+              <polygon points="252.6,178.0 266.4,185.0 252.6,192.0 238.8,185.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:238.8px 203.0px; animation-delay:8.2s">
-              <polygon points="225.0,179.1 238.8,186.1 238.8,203.0 225.0,196.0" fill="#0284c7" />
-              <polygon points="238.8,186.1 252.6,179.1 252.6,196.0 238.8,203.0" fill="#0369a1" />
-              <polygon points="238.8,172.1 252.6,179.1 238.8,186.1 225.0,179.1" fill="#38bdf8" />
+              <polygon points="225.0,192.0 238.8,199.0 238.8,203.0 225.0,196.0" fill="#0f172a" />
+              <polygon points="238.8,199.0 252.6,192.0 252.6,196.0 238.8,203.0" fill="#172033" />
+              <polygon points="238.8,185.0 252.6,192.0 238.8,199.0 225.0,192.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:225.0px 210.0px; animation-delay:8.24s">
-              <polygon points="211.2,199.0 225.0,206.0 225.0,210.0 211.2,203.0" fill="#0f172a" />
-              <polygon points="225.0,206.0 238.8,199.0 238.8,203.0 225.0,210.0" fill="#172033" />
-              <polygon points="225.0,192.0 238.8,199.0 225.0,206.0 211.2,199.0" fill="#1e293b" />
+              <polygon points="211.2,185.4 225.0,192.4 225.0,210.0 211.2,203.0" fill="#0284c7" />
+              <polygon points="225.0,192.4 238.8,185.4 238.8,203.0 225.0,210.0" fill="#0369a1" />
+              <polygon points="225.0,178.4 238.8,185.4 225.0,192.4 211.2,185.4" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:211.2px 217.0px; animation-delay:8.28s">
-              <polygon points="197.4,206.0 211.2,213.0 211.2,217.0 197.4,210.0" fill="#0f172a" />
-              <polygon points="211.2,213.0 225.0,206.0 225.0,210.0 211.2,217.0" fill="#172033" />
-              <polygon points="211.2,199.0 225.0,206.0 211.2,213.0 197.4,206.0" fill="#1e293b" />
+              <polygon points="197.4,181.3 211.2,188.3 211.2,217.0 197.4,210.0" fill="#0284c7" />
+              <polygon points="211.2,188.3 225.0,181.3 225.0,210.0 211.2,217.0" fill="#0369a1" />
+              <polygon points="211.2,174.3 225.0,181.3 211.2,188.3 197.4,181.3" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:197.4px 224.0px; animation-delay:8.32s">
-              <polygon points="183.6,213.0 197.4,220.0 197.4,224.0 183.6,217.0" fill="#0f172a" />
-              <polygon points="197.4,220.0 211.2,213.0 211.2,217.0 197.4,224.0" fill="#172033" />
-              <polygon points="197.4,206.0 211.2,213.0 197.4,220.0 183.6,213.0" fill="#1e293b" />
+              <polygon points="183.6,171.6 197.4,178.6 197.4,224.0 183.6,217.0" fill="#0ea5e9" />
+              <polygon points="197.4,178.6 211.2,171.6 211.2,217.0 197.4,224.0" fill="#0284c7" />
+              <polygon points="197.4,164.6 211.2,171.6 197.4,178.6 183.6,171.6" fill="#7dd3fc" />
             </g>
             
             <g class="iso-tower" style="transform-origin:183.6px 231.0px; animation-delay:8.36s">
-              <polygon points="169.8,192.5 183.6,199.5 183.6,231.0 169.8,224.0" fill="#0284c7" />
-              <polygon points="183.6,199.5 197.4,192.5 197.4,224.0 183.6,231.0" fill="#0369a1" />
-              <polygon points="183.6,185.5 197.4,192.5 183.6,199.5 169.8,192.5" fill="#38bdf8" />
+              <polygon points="169.8,220.0 183.6,227.0 183.6,231.0 169.8,224.0" fill="#0f172a" />
+              <polygon points="183.6,227.0 197.4,220.0 197.4,224.0 183.6,231.0" fill="#172033" />
+              <polygon points="183.6,213.0 197.4,220.0 183.6,227.0 169.8,220.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:169.8px 238.0px; animation-delay:8.4s">
@@ -162,21 +162,21 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:238.8px 217.0px; animation-delay:8.32s">
-              <polygon points="225.0,193.1 238.8,200.1 238.8,217.0 225.0,210.0" fill="#0284c7" />
-              <polygon points="238.8,200.1 252.6,193.1 252.6,210.0 238.8,217.0" fill="#0369a1" />
-              <polygon points="238.8,186.1 252.6,193.1 238.8,200.1 225.0,193.1" fill="#38bdf8" />
+              <polygon points="225.0,192.4 238.8,199.4 238.8,217.0 225.0,210.0" fill="#0284c7" />
+              <polygon points="238.8,199.4 252.6,192.4 252.6,210.0 238.8,217.0" fill="#0369a1" />
+              <polygon points="238.8,185.4 252.6,192.4 238.8,199.4 225.0,192.4" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:225.0px 224.0px; animation-delay:8.36s">
-              <polygon points="211.2,190.4 225.0,197.4 225.0,224.0 211.2,217.0" fill="#0284c7" />
-              <polygon points="225.0,197.4 238.8,190.4 238.8,217.0 225.0,224.0" fill="#0369a1" />
-              <polygon points="225.0,183.4 238.8,190.4 225.0,197.4 211.2,190.4" fill="#38bdf8" />
+              <polygon points="211.2,188.3 225.0,195.3 225.0,224.0 211.2,217.0" fill="#0284c7" />
+              <polygon points="225.0,195.3 238.8,188.3 238.8,217.0 225.0,224.0" fill="#0369a1" />
+              <polygon points="225.0,181.3 238.8,188.3 225.0,195.3 211.2,188.3" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:211.2px 231.0px; animation-delay:8.4s">
-              <polygon points="197.4,182.8 211.2,189.8 211.2,231.0 197.4,224.0" fill="#0ea5e9" />
-              <polygon points="211.2,189.8 225.0,182.8 225.0,224.0 211.2,231.0" fill="#0284c7" />
-              <polygon points="211.2,175.8 225.0,182.8 211.2,189.8 197.4,182.8" fill="#7dd3fc" />
+              <polygon points="197.4,220.0 211.2,227.0 211.2,231.0 197.4,224.0" fill="#0f172a" />
+              <polygon points="211.2,227.0 225.0,220.0 225.0,224.0 211.2,231.0" fill="#172033" />
+              <polygon points="211.2,213.0 225.0,220.0 211.2,227.0 197.4,220.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:197.4px 238.0px; animation-delay:8.44s">
@@ -204,15 +204,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:252.6px 224.0px; animation-delay:8.4s">
-              <polygon points="238.8,200.1 252.6,207.1 252.6,224.0 238.8,217.0" fill="#0284c7" />
-              <polygon points="252.6,207.1 266.4,200.1 266.4,217.0 252.6,224.0" fill="#0369a1" />
-              <polygon points="252.6,193.1 266.4,200.1 252.6,207.1 238.8,200.1" fill="#38bdf8" />
+              <polygon points="238.8,213.0 252.6,220.0 252.6,224.0 238.8,217.0" fill="#0f172a" />
+              <polygon points="252.6,220.0 266.4,213.0 266.4,217.0 252.6,224.0" fill="#172033" />
+              <polygon points="252.6,206.0 266.4,213.0 252.6,220.0 238.8,213.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:238.8px 231.0px; animation-delay:8.44s">
-              <polygon points="225.0,197.4 238.8,204.4 238.8,231.0 225.0,224.0" fill="#0284c7" />
-              <polygon points="238.8,204.4 252.6,197.4 252.6,224.0 238.8,231.0" fill="#0369a1" />
-              <polygon points="238.8,190.4 252.6,197.4 238.8,204.4 225.0,197.4" fill="#38bdf8" />
+              <polygon points="225.0,220.0 238.8,227.0 238.8,231.0 225.0,224.0" fill="#0f172a" />
+              <polygon points="238.8,227.0 252.6,220.0 252.6,224.0 238.8,231.0" fill="#172033" />
+              <polygon points="238.8,213.0 252.6,220.0 238.8,227.0 225.0,220.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:225.0px 238.0px; animation-delay:8.48s">
@@ -300,9 +300,9 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:252.6px 252.0px; animation-delay:8.64s">
-              <polygon points="238.8,241.0 252.6,248.0 252.6,252.0 238.8,245.0" fill="#0f172a" />
-              <polygon points="252.6,248.0 266.4,241.0 266.4,245.0 252.6,252.0" fill="#172033" />
-              <polygon points="252.6,234.0 266.4,241.0 252.6,248.0 238.8,241.0" fill="#1e293b" />
+              <polygon points="238.8,227.4 252.6,234.4 252.6,252.0 238.8,245.0" fill="#0284c7" />
+              <polygon points="252.6,234.4 266.4,227.4 266.4,245.0 252.6,252.0" fill="#0369a1" />
+              <polygon points="252.6,220.4 266.4,227.4 252.6,234.4 238.8,227.4" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:238.8px 259.0px; animation-delay:8.68s">
@@ -342,15 +342,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:266.4px 259.0px; animation-delay:8.72s">
-              <polygon points="252.6,235.1 266.4,242.1 266.4,259.0 252.6,252.0" fill="#0284c7" />
-              <polygon points="266.4,242.1 280.2,235.1 280.2,252.0 266.4,259.0" fill="#0369a1" />
-              <polygon points="266.4,228.1 280.2,235.1 266.4,242.1 252.6,235.1" fill="#38bdf8" />
+              <polygon points="252.6,248.0 266.4,255.0 266.4,259.0 252.6,252.0" fill="#0f172a" />
+              <polygon points="266.4,255.0 280.2,248.0 280.2,252.0 266.4,259.0" fill="#172033" />
+              <polygon points="266.4,241.0 280.2,248.0 266.4,255.0 252.6,248.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:252.6px 266.0px; animation-delay:8.76s">
-              <polygon points="238.8,255.0 252.6,262.0 252.6,266.0 238.8,259.0" fill="#0f172a" />
-              <polygon points="252.6,262.0 266.4,255.0 266.4,259.0 252.6,266.0" fill="#172033" />
-              <polygon points="252.6,248.0 266.4,255.0 252.6,262.0 238.8,255.0" fill="#1e293b" />
+              <polygon points="238.8,230.3 252.6,237.3 252.6,266.0 238.8,259.0" fill="#0284c7" />
+              <polygon points="252.6,237.3 266.4,230.3 266.4,259.0 252.6,266.0" fill="#0369a1" />
+              <polygon points="252.6,223.3 266.4,230.3 252.6,237.3 238.8,230.3" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:238.8px 273.0px; animation-delay:8.8s">
@@ -372,15 +372,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:307.8px 252.0px; animation-delay:8.72s">
-              <polygon points="294.0,241.0 307.8,248.0 307.8,252.0 294.0,245.0" fill="#0f172a" />
-              <polygon points="307.8,248.0 321.6,241.0 321.6,245.0 307.8,252.0" fill="#172033" />
-              <polygon points="307.8,234.0 321.6,241.0 307.8,248.0 294.0,241.0" fill="#1e293b" />
+              <polygon points="294.0,221.9 307.8,228.9 307.8,252.0 294.0,245.0" fill="#0284c7" />
+              <polygon points="307.8,228.9 321.6,221.9 321.6,245.0 307.8,252.0" fill="#0369a1" />
+              <polygon points="307.8,214.9 321.6,221.9 307.8,228.9 294.0,221.9" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:294.0px 259.0px; animation-delay:8.76s">
-              <polygon points="280.2,248.0 294.0,255.0 294.0,259.0 280.2,252.0" fill="#0f172a" />
-              <polygon points="294.0,255.0 307.8,248.0 307.8,252.0 294.0,259.0" fill="#172033" />
-              <polygon points="294.0,241.0 307.8,248.0 294.0,255.0 280.2,248.0" fill="#1e293b" />
+              <polygon points="280.2,223.3 294.0,230.3 294.0,259.0 280.2,252.0" fill="#0284c7" />
+              <polygon points="294.0,230.3 307.8,223.3 307.8,252.0 294.0,259.0" fill="#0369a1" />
+              <polygon points="294.0,216.3 307.8,223.3 294.0,230.3 280.2,223.3" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:280.2px 266.0px; animation-delay:8.8s">
@@ -390,15 +390,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:266.4px 273.0px; animation-delay:8.84s">
-              <polygon points="252.6,239.4 266.4,246.4 266.4,273.0 252.6,266.0" fill="#0284c7" />
-              <polygon points="266.4,246.4 280.2,239.4 280.2,266.0 266.4,273.0" fill="#0369a1" />
-              <polygon points="266.4,232.4 280.2,239.4 266.4,246.4 252.6,239.4" fill="#38bdf8" />
+              <polygon points="252.6,242.9 266.4,249.9 266.4,273.0 252.6,266.0" fill="#0284c7" />
+              <polygon points="266.4,249.9 280.2,242.9 280.2,266.0 266.4,273.0" fill="#0369a1" />
+              <polygon points="266.4,235.9 280.2,242.9 266.4,249.9 252.6,242.9" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:252.6px 280.0px; animation-delay:8.88s">
-              <polygon points="238.8,269.0 252.6,276.0 252.6,280.0 238.8,273.0" fill="#0f172a" />
-              <polygon points="252.6,276.0 266.4,269.0 266.4,273.0 252.6,280.0" fill="#172033" />
-              <polygon points="252.6,262.0 266.4,269.0 252.6,276.0 238.8,269.0" fill="#1e293b" />
+              <polygon points="238.8,183.0 252.6,190.0 252.6,280.0 238.8,273.0" fill="#38bdf8" />
+              <polygon points="252.6,190.0 266.4,183.0 266.4,273.0 252.6,280.0" fill="#0ea5e9" />
+              <polygon points="252.6,176.0 266.4,183.0 252.6,190.0 238.8,183.0" fill="#e0f2fe" />
             </g>
             
             <g class="iso-tower" style="transform-origin:349.2px 245.0px; animation-delay:8.72s">
@@ -414,15 +414,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:321.6px 259.0px; animation-delay:8.8s">
-              <polygon points="307.8,230.2 321.6,237.2 321.6,259.0 307.8,252.0" fill="#0284c7" />
-              <polygon points="321.6,237.2 335.4,230.2 335.4,252.0 321.6,259.0" fill="#0369a1" />
-              <polygon points="321.6,223.2 335.4,230.2 321.6,237.2 307.8,230.2" fill="#38bdf8" />
+              <polygon points="307.8,248.0 321.6,255.0 321.6,259.0 307.8,252.0" fill="#0f172a" />
+              <polygon points="321.6,255.0 335.4,248.0 335.4,252.0 321.6,259.0" fill="#172033" />
+              <polygon points="321.6,241.0 335.4,248.0 321.6,255.0 307.8,248.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:307.8px 266.0px; animation-delay:8.84s">
-              <polygon points="294.0,232.4 307.8,239.4 307.8,266.0 294.0,259.0" fill="#0284c7" />
-              <polygon points="307.8,239.4 321.6,232.4 321.6,259.0 307.8,266.0" fill="#0369a1" />
-              <polygon points="307.8,225.4 321.6,232.4 307.8,239.4 294.0,232.4" fill="#38bdf8" />
+              <polygon points="294.0,255.0 307.8,262.0 307.8,266.0 294.0,259.0" fill="#0f172a" />
+              <polygon points="307.8,262.0 321.6,255.0 321.6,259.0 307.8,266.0" fill="#172033" />
+              <polygon points="307.8,248.0 321.6,255.0 307.8,262.0 294.0,255.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:294.0px 273.0px; animation-delay:8.88s">
@@ -432,15 +432,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:280.2px 280.0px; animation-delay:8.92s">
-              <polygon points="266.4,251.2 280.2,258.2 280.2,280.0 266.4,273.0" fill="#0284c7" />
-              <polygon points="280.2,258.2 294.0,251.2 294.0,273.0 280.2,280.0" fill="#0369a1" />
-              <polygon points="280.2,244.2 294.0,251.2 280.2,258.2 266.4,251.2" fill="#38bdf8" />
+              <polygon points="266.4,269.0 280.2,276.0 280.2,280.0 266.4,273.0" fill="#0f172a" />
+              <polygon points="280.2,276.0 294.0,269.0 294.0,273.0 280.2,280.0" fill="#172033" />
+              <polygon points="280.2,262.0 294.0,269.0 280.2,276.0 266.4,269.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:266.4px 287.0px; animation-delay:8.96s">
-              <polygon points="252.6,199.8 266.4,206.8 266.4,287.0 252.6,280.0" fill="#38bdf8" />
-              <polygon points="266.4,206.8 280.2,199.8 280.2,280.0 266.4,287.0" fill="#0ea5e9" />
-              <polygon points="266.4,192.8 280.2,199.8 266.4,206.8 252.6,199.8" fill="#e0f2fe" />
+              <polygon points="252.6,276.0 266.4,283.0 266.4,287.0 252.6,280.0" fill="#0f172a" />
+              <polygon points="266.4,283.0 280.2,276.0 280.2,280.0 266.4,287.0" fill="#172033" />
+              <polygon points="266.4,269.0 280.2,276.0 266.4,283.0 252.6,276.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:363.0px 252.0px; animation-delay:8.8s">
@@ -450,15 +450,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:349.2px 259.0px; animation-delay:8.84s">
-              <polygon points="335.4,248.0 349.2,255.0 349.2,259.0 335.4,252.0" fill="#0f172a" />
-              <polygon points="349.2,255.0 363.0,248.0 363.0,252.0 349.2,259.0" fill="#172033" />
-              <polygon points="349.2,241.0 363.0,248.0 349.2,255.0 335.4,248.0" fill="#1e293b" />
+              <polygon points="335.4,223.3 349.2,230.3 349.2,259.0 335.4,252.0" fill="#0284c7" />
+              <polygon points="349.2,230.3 363.0,223.3 363.0,252.0 349.2,259.0" fill="#0369a1" />
+              <polygon points="349.2,216.3 363.0,223.3 349.2,230.3 335.4,223.3" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:335.4px 266.0px; animation-delay:8.88s">
-              <polygon points="321.6,255.0 335.4,262.0 335.4,266.0 321.6,259.0" fill="#0f172a" />
-              <polygon points="335.4,262.0 349.2,255.0 349.2,259.0 335.4,266.0" fill="#172033" />
-              <polygon points="335.4,248.0 349.2,255.0 335.4,262.0 321.6,255.0" fill="#1e293b" />
+              <polygon points="321.6,241.4 335.4,248.4 335.4,266.0 321.6,259.0" fill="#0284c7" />
+              <polygon points="335.4,248.4 349.2,241.4 349.2,259.0 335.4,266.0" fill="#0369a1" />
+              <polygon points="335.4,234.4 349.2,241.4 335.4,248.4 321.6,241.4" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:321.6px 273.0px; animation-delay:8.92s">
@@ -492,15 +492,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:363.0px 266.0px; animation-delay:8.92s">
-              <polygon points="349.2,232.4 363.0,239.4 363.0,266.0 349.2,259.0" fill="#0284c7" />
-              <polygon points="363.0,239.4 376.8,232.4 376.8,259.0 363.0,266.0" fill="#0369a1" />
-              <polygon points="363.0,225.4 376.8,232.4 363.0,239.4 349.2,232.4" fill="#38bdf8" />
+              <polygon points="349.2,255.0 363.0,262.0 363.0,266.0 349.2,259.0" fill="#0f172a" />
+              <polygon points="363.0,262.0 376.8,255.0 376.8,259.0 363.0,266.0" fill="#172033" />
+              <polygon points="363.0,248.0 376.8,255.0 363.0,262.0 349.2,255.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:349.2px 273.0px; animation-delay:8.96s">
-              <polygon points="335.4,249.1 349.2,256.1 349.2,273.0 335.4,266.0" fill="#0284c7" />
-              <polygon points="349.2,256.1 363.0,249.1 363.0,266.0 349.2,273.0" fill="#0369a1" />
-              <polygon points="349.2,242.1 363.0,249.1 349.2,256.1 335.4,249.1" fill="#38bdf8" />
+              <polygon points="335.4,262.0 349.2,269.0 349.2,273.0 335.4,266.0" fill="#0f172a" />
+              <polygon points="349.2,269.0 363.0,262.0 363.0,266.0 349.2,273.0" fill="#172033" />
+              <polygon points="349.2,255.0 363.0,262.0 349.2,269.0 335.4,262.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:335.4px 280.0px; animation-delay:9.0s">
@@ -600,9 +600,9 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:335.4px 308.0px; animation-delay:9.24s">
-              <polygon points="321.6,297.0 335.4,304.0 335.4,308.0 321.6,301.0" fill="#0f172a" />
-              <polygon points="335.4,304.0 349.2,297.0 349.2,301.0 335.4,308.0" fill="#172033" />
-              <polygon points="335.4,290.0 349.2,297.0 335.4,304.0 321.6,297.0" fill="#1e293b" />
+              <polygon points="321.6,277.9 335.4,284.9 335.4,308.0 321.6,301.0" fill="#0284c7" />
+              <polygon points="335.4,284.9 349.2,277.9 349.2,301.0 335.4,308.0" fill="#0369a1" />
+              <polygon points="335.4,270.9 349.2,277.9 335.4,284.9 321.6,277.9" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:321.6px 315.0px; animation-delay:9.28s">
@@ -636,15 +636,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:363.0px 308.0px; animation-delay:9.28s">
-              <polygon points="349.2,297.0 363.0,304.0 363.0,308.0 349.2,301.0" fill="#0f172a" />
-              <polygon points="363.0,304.0 376.8,297.0 376.8,301.0 363.0,308.0" fill="#172033" />
-              <polygon points="363.0,290.0 376.8,297.0 363.0,304.0 349.2,297.0" fill="#1e293b" />
+              <polygon points="349.2,283.4 363.0,290.4 363.0,308.0 349.2,301.0" fill="#0284c7" />
+              <polygon points="363.0,290.4 376.8,283.4 376.8,301.0 363.0,308.0" fill="#0369a1" />
+              <polygon points="363.0,276.4 376.8,283.4 363.0,290.4 349.2,283.4" fill="#38bdf8" />
             </g>
             
             <g class="iso-tower" style="transform-origin:349.2px 315.0px; animation-delay:9.32s">
-              <polygon points="335.4,286.2 349.2,293.2 349.2,315.0 335.4,308.0" fill="#0284c7" />
-              <polygon points="349.2,293.2 363.0,286.2 363.0,308.0 349.2,315.0" fill="#0369a1" />
-              <polygon points="349.2,279.2 363.0,286.2 349.2,293.2 335.4,286.2" fill="#38bdf8" />
+              <polygon points="335.4,304.0 349.2,311.0 349.2,315.0 335.4,308.0" fill="#0f172a" />
+              <polygon points="349.2,311.0 363.0,304.0 363.0,308.0 349.2,315.0" fill="#172033" />
+              <polygon points="349.2,297.0 363.0,304.0 349.2,311.0 335.4,304.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:335.4px 322.0px; animation-delay:9.36s">
@@ -678,9 +678,9 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:376.8px 315.0px; animation-delay:9.36s">
-              <polygon points="363.0,291.1 376.8,298.1 376.8,315.0 363.0,308.0" fill="#0284c7" />
-              <polygon points="376.8,298.1 390.6,291.1 390.6,308.0 376.8,315.0" fill="#0369a1" />
-              <polygon points="376.8,284.1 390.6,291.1 376.8,298.1 363.0,291.1" fill="#38bdf8" />
+              <polygon points="363.0,304.0 376.8,311.0 376.8,315.0 363.0,308.0" fill="#0f172a" />
+              <polygon points="376.8,311.0 390.6,304.0 390.6,308.0 376.8,315.0" fill="#172033" />
+              <polygon points="376.8,297.0 390.6,304.0 376.8,311.0 363.0,304.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:363.0px 322.0px; animation-delay:9.4s">
@@ -750,9 +750,9 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:432.0px 315.0px; animation-delay:9.44s">
-              <polygon points="418.2,304.0 432.0,311.0 432.0,315.0 418.2,308.0" fill="#0f172a" />
-              <polygon points="432.0,311.0 445.8,304.0 445.8,308.0 432.0,315.0" fill="#172033" />
-              <polygon points="432.0,297.0 445.8,304.0 432.0,311.0 418.2,304.0" fill="#1e293b" />
+              <polygon points="418.2,262.6 432.0,269.6 432.0,315.0 418.2,308.0" fill="#0ea5e9" />
+              <polygon points="432.0,269.6 445.8,262.6 445.8,308.0 432.0,315.0" fill="#0284c7" />
+              <polygon points="432.0,255.6 445.8,262.6 432.0,269.6 418.2,262.6" fill="#7dd3fc" />
             </g>
             
             <g class="iso-tower" style="transform-origin:418.2px 322.0px; animation-delay:9.48s">
@@ -774,15 +774,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:376.8px 343.0px; animation-delay:9.6s">
-              <polygon points="363.0,332.0 376.8,339.0 376.8,343.0 363.0,336.0" fill="#0f172a" />
-              <polygon points="376.8,339.0 390.6,332.0 390.6,336.0 376.8,343.0" fill="#172033" />
-              <polygon points="376.8,325.0 390.6,332.0 376.8,339.0 363.0,332.0" fill="#1e293b" />
+              <polygon points="363.0,273.9 376.8,280.9 376.8,343.0 363.0,336.0" fill="#0ea5e9" />
+              <polygon points="376.8,280.9 390.6,273.9 390.6,336.0 376.8,343.0" fill="#0284c7" />
+              <polygon points="376.8,266.9 390.6,273.9 376.8,280.9 363.0,273.9" fill="#7dd3fc" />
             </g>
             
             <g class="iso-tower" style="transform-origin:473.4px 308.0px; animation-delay:9.44s">
-              <polygon points="459.6,297.0 473.4,304.0 473.4,308.0 459.6,301.0" fill="#0f172a" />
-              <polygon points="473.4,304.0 487.2,297.0 487.2,301.0 473.4,308.0" fill="#172033" />
-              <polygon points="473.4,290.0 487.2,297.0 473.4,304.0 459.6,297.0" fill="#1e293b" />
+              <polygon points="459.6,222.1 473.4,229.1 473.4,308.0 459.6,301.0" fill="#38bdf8" />
+              <polygon points="473.4,229.1 487.2,222.1 487.2,301.0 473.4,308.0" fill="#0ea5e9" />
+              <polygon points="473.4,215.1 487.2,222.1 473.4,229.1 459.6,222.1" fill="#e0f2fe" />
             </g>
             
             <g class="iso-tower" style="transform-origin:459.6px 315.0px; animation-delay:9.48s">
@@ -792,9 +792,9 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:445.8px 322.0px; animation-delay:9.52s">
-              <polygon points="432.0,273.8 445.8,280.8 445.8,322.0 432.0,315.0" fill="#0ea5e9" />
-              <polygon points="445.8,280.8 459.6,273.8 459.6,315.0 445.8,322.0" fill="#0284c7" />
-              <polygon points="445.8,266.8 459.6,273.8 445.8,280.8 432.0,273.8" fill="#7dd3fc" />
+              <polygon points="432.0,311.0 445.8,318.0 445.8,322.0 432.0,315.0" fill="#0f172a" />
+              <polygon points="445.8,318.0 459.6,311.0 459.6,315.0 445.8,322.0" fill="#172033" />
+              <polygon points="445.8,304.0 459.6,311.0 445.8,318.0 432.0,311.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:432.0px 329.0px; animation-delay:9.56s">
@@ -816,51 +816,15 @@
             </g>
             
             <g class="iso-tower" style="transform-origin:390.6px 350.0px; animation-delay:9.68s">
-              <polygon points="376.8,287.1 390.6,294.1 390.6,350.0 376.8,343.0" fill="#0ea5e9" />
-              <polygon points="390.6,294.1 404.4,287.1 404.4,343.0 390.6,350.0" fill="#0284c7" />
-              <polygon points="390.6,280.1 404.4,287.1 390.6,294.1 376.8,287.1" fill="#7dd3fc" />
+              <polygon points="376.8,339.0 390.6,346.0 390.6,350.0 376.8,343.0" fill="#0f172a" />
+              <polygon points="390.6,346.0 404.4,339.0 404.4,343.0 390.6,350.0" fill="#172033" />
+              <polygon points="390.6,332.0 404.4,339.0 390.6,346.0 376.8,339.0" fill="#1e293b" />
             </g>
             
             <g class="iso-tower" style="transform-origin:487.2px 315.0px; animation-delay:9.52s">
-              <polygon points="473.4,237.5 487.2,244.5 487.2,315.0 473.4,308.0" fill="#38bdf8" />
-              <polygon points="487.2,244.5 501.0,237.5 501.0,308.0 487.2,315.0" fill="#0ea5e9" />
-              <polygon points="487.2,230.5 501.0,237.5 487.2,244.5 473.4,237.5" fill="#e0f2fe" />
-            </g>
-            
-            <g class="iso-tower" style="transform-origin:473.4px 322.0px; animation-delay:9.56s">
-              <polygon points="459.6,311.0 473.4,318.0 473.4,322.0 459.6,315.0" fill="#0f172a" />
-              <polygon points="473.4,318.0 487.2,311.0 487.2,315.0 473.4,322.0" fill="#172033" />
-              <polygon points="473.4,304.0 487.2,311.0 473.4,318.0 459.6,311.0" fill="#1e293b" />
-            </g>
-            
-            <g class="iso-tower" style="transform-origin:459.6px 329.0px; animation-delay:9.6s">
-              <polygon points="445.8,318.0 459.6,325.0 459.6,329.0 445.8,322.0" fill="#0f172a" />
-              <polygon points="459.6,325.0 473.4,318.0 473.4,322.0 459.6,329.0" fill="#172033" />
-              <polygon points="459.6,311.0 473.4,318.0 459.6,325.0 445.8,318.0" fill="#1e293b" />
-            </g>
-            
-            <g class="iso-tower" style="transform-origin:445.8px 336.0px; animation-delay:9.64s">
-              <polygon points="432.0,325.0 445.8,332.0 445.8,336.0 432.0,329.0" fill="#0f172a" />
-              <polygon points="445.8,332.0 459.6,325.0 459.6,329.0 445.8,336.0" fill="#172033" />
-              <polygon points="445.8,318.0 459.6,325.0 445.8,332.0 432.0,325.0" fill="#1e293b" />
-            </g>
-            
-            <g class="iso-tower" style="transform-origin:432.0px 343.0px; animation-delay:9.68s">
-              <polygon points="418.2,332.0 432.0,339.0 432.0,343.0 418.2,336.0" fill="#0f172a" />
-              <polygon points="432.0,339.0 445.8,332.0 445.8,336.0 432.0,343.0" fill="#172033" />
-              <polygon points="432.0,325.0 445.8,332.0 432.0,339.0 418.2,332.0" fill="#1e293b" />
-            </g>
-            
-            <g class="iso-tower" style="transform-origin:418.2px 350.0px; animation-delay:9.72s">
-              <polygon points="404.4,339.0 418.2,346.0 418.2,350.0 404.4,343.0" fill="#0f172a" />
-              <polygon points="418.2,346.0 432.0,339.0 432.0,343.0 418.2,350.0" fill="#172033" />
-              <polygon points="418.2,332.0 432.0,339.0 418.2,346.0 404.4,339.0" fill="#1e293b" />
-            </g>
-            
-            <g class="iso-tower" style="transform-origin:404.4px 357.0px; animation-delay:9.76s">
-              <polygon points="390.6,346.0 404.4,353.0 404.4,357.0 390.6,350.0" fill="#0f172a" />
-              <polygon points="404.4,353.0 418.2,346.0 418.2,350.0 404.4,357.0" fill="#172033" />
-              <polygon points="404.4,339.0 418.2,346.0 404.4,353.0 390.6,346.0" fill="#1e293b" />
+              <polygon points="473.4,304.0 487.2,311.0 487.2,315.0 473.4,308.0" fill="#0f172a" />
+              <polygon points="487.2,311.0 501.0,304.0 501.0,308.0 487.2,315.0" fill="#172033" />
+              <polygon points="487.2,297.0 501.0,304.0 487.2,311.0 473.4,304.0" fill="#1e293b" />
             </g>
             </g>
 
@@ -873,7 +837,7 @@
     <text x="615" y="170" font-family="monospace" font-size="30" font-weight="700" fill="#38bdf8">201</text>
 
     <text x="615" y="210" font-family="monospace" font-size="11.5" fill="#64748b">ACTIVE BUILD DAYS (20W)</text>
-    <text x="615" y="240" font-family="monospace" font-size="26" font-weight="700" fill="#f8fafc">26 <tspan font-size="13" fill="#34d399">days</tspan></text>
+    <text x="615" y="240" font-family="monospace" font-size="26" font-weight="700" fill="#f8fafc">21 <tspan font-size="13" fill="#34d399">days</tspan></text>
 
     <text x="615" y="280" font-family="monospace" font-size="11.5" fill="#64748b">ELEVATION SCALE</text>
     <rect x="615" y="294" width="16" height="16" rx="3" fill="#1e293b" />
