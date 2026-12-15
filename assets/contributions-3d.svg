@@ -832,6 +832,12 @@
               <polygon points="473.4,318.0 487.2,311.0 487.2,315.0 473.4,322.0" fill="#172033" />
               <polygon points="473.4,304.0 487.2,311.0 473.4,318.0 459.6,311.0" fill="#1e293b" />
             </g>
+            
+            <g class="iso-tower" style="transform-origin:459.6px 329.0px; animation-delay:9.6s">
+              <polygon points="445.8,298.9 459.6,305.9 459.6,329.0 445.8,322.0" fill="#0284c7" />
+              <polygon points="459.6,305.9 473.4,298.9 473.4,322.0 459.6,329.0" fill="#0369a1" />
+              <polygon points="459.6,291.9 473.4,298.9 459.6,305.9 445.8,298.9" fill="#38bdf8" />
+            </g>
             </g>
 
   <g class="stat-fade">
@@ -840,10 +846,10 @@
     <line x1="615" y1="108" x2="800" y2="108" stroke="#1e293b" stroke-width="1" />
 
     <text x="615" y="138" font-family="monospace" font-size="11.5" fill="#64748b">ANNUAL CONTRIBUTIONS</text>
-    <text x="615" y="170" font-family="monospace" font-size="30" font-weight="700" fill="#38bdf8">208</text>
+    <text x="615" y="170" font-family="monospace" font-size="30" font-weight="700" fill="#38bdf8">210</text>
 
     <text x="615" y="210" font-family="monospace" font-size="11.5" fill="#64748b">ACTIVE BUILD DAYS (20W)</text>
-    <text x="615" y="240" font-family="monospace" font-size="26" font-weight="700" fill="#f8fafc">17 <tspan font-size="13" fill="#34d399">days</tspan></text>
+    <text x="615" y="240" font-family="monospace" font-size="26" font-weight="700" fill="#f8fafc">18 <tspan font-size="13" fill="#34d399">days</tspan></text>
 
     <text x="615" y="280" font-family="monospace" font-size="11.5" fill="#64748b">ELEVATION SCALE</text>
     <rect x="615" y="294" width="16" height="16" rx="3" fill="#1e293b" />

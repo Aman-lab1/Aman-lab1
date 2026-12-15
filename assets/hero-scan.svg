@@ -110,7 +110,7 @@
         
         <g class="telemetry-row" style="animation-delay:1.75s">
           <text x="405" y="278" class="key-label">Builds</text>
-          <text x="520" y="278" class="val-label" fill="#f1f5f9">6 public repositories</text>
+          <text x="520" y="278" class="val-label" fill="#f1f5f9">7 public repositories</text>
           <line x1="405" y1="290" x2="804" y2="290" stroke="#1e293b" stroke-width="1" />
         </g>
         
